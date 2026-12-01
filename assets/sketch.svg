@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" fill="none" stroke="#1d1d1b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- ceiling soffit -->
+  <path d="M0 40 H1200 M0 56 H1200"/>
+  <!-- upper cabinets -->
+  <g>
+    <rect x="40" y="70" width="560" height="170"/>
+    <path d="M180 70 V240 M320 70 V240 M460 70 V240"/>
+    <path d="M50 80 h120 v150 h-120 z M190 80 h120 v150 h-120 z M330 80 h120 v150 h-120 z M470 80 h120 v150 h-120 z" stroke-width=".7"/>
+    <path d="M160 200 v20 M200 200 v20 M440 200 v20 M480 200 v20"/>
+  </g>
+  <!-- hood -->
+  <path d="M640 56 V150 H760 V56 M610 150 H790 L760 190 H640 Z"/>
+  <!-- tall unit -->
+  <rect x="860" y="70" width="300" height="440"/>
+  <path d="M1010 70 V510 M860 230 H1160 M860 330 H1010"/>
+  <rect x="880" y="250" width="110" height="64" stroke-width=".7"/>
+  <rect x="880" y="345" width="110" height="64" stroke-width=".7"/>
+  <path d="M1030 150 v40 M1030 400 v40"/>
+  <!-- backsplash tiles -->
+  <g stroke-width=".5">
+    <path d="M40 270 H840 M40 300 H840"/>
+    <path d="M80 240 V270 M160 240 V270 M240 240 V270 M320 240 V270 M400 240 V270 M480 240 V270 M560 240 V270 M640 240 V270 M720 240 V270 M800 240 V270"/>
+    <path d="M120 270 V300 M200 270 V300 M280 270 V300 M360 270 V300 M440 270 V300 M520 270 V300 M600 270 V300 M680 270 V300 M760 270 V300"/>
+  </g>
+  <!-- worktop -->
+  <path d="M30 316 H850 V332 H30 Z"/>
+  <!-- hob + sink -->
+  <path d="M630 316 l10 -8 h110 l10 8"/>
+  <path d="M220 316 c0 -10 100 -10 100 0 M268 308 v-26 h14"/>
+  <!-- base cabinets -->
+  <rect x="40" y="332" width="800" height="168"/>
+  <path d="M200 332 V500 M360 332 V500 M520 332 V500 M680 332 V500"/>
+  <path d="M520 388 H680 M520 444 H680 M680 388 H840" stroke-width=".8"/>
+  <path d="M100 350 h40 M260 350 h40 M420 350 h40 M580 352 h40 M580 408 h40 M580 464 h40 M740 352 h40 M740 408 h40"/>
+  <!-- plinth + floor -->
+  <path d="M40 500 V512 H840 V500"/>
+  <path d="M0 512 H1200"/>
+  <path d="M0 560 L120 512 M260 560 L320 512 M520 560 L530 512 M780 560 L740 512 M1040 560 L950 512" stroke-width=".5"/>
+</svg>
